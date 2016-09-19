@@ -1,1 +1,1 @@
-ABot Project
+ABot Project 를 진행하면서 발생되는 모든 이슈와 지식들을 여기에 기록한다!!
